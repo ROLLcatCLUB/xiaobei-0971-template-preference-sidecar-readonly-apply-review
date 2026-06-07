@@ -1,0 +1,22 @@
+{
+  "stage_id": "0971F_TEMPLATE_PREFERENCE_STORE_SIDECAR_READONLY_APPLY_V0_SEAL",
+  "final_status": "SEALED",
+  "zip_file": "template_preference_store_sidecar_readonly_apply_v0_seal_0971F_review_package.zip",
+  "zip_entries": [
+    "docs/foundation/template_preference_store_sidecar_readonly_apply_v0_seal_0971F.md",
+    "docs/foundation/template_preference_store_sidecar_readonly_apply_v0_seal_0971F.json",
+    "docs/foundation/template_preference_store_sidecar_payload_schema_0971B.json",
+    "outputs/template_preference_sidecar_0971C/sidecar_candidate_payload_0971C.json",
+    "outputs/template_preference_sidecar_0971D/sidecar_preflight_result_0971D.json",
+    "outputs/template_preference_sidecar_0971E/sidecar_readonly_apply_smoke_0971E.json",
+    "outputs/template_preference_sidecar_0971F/sidecar_readonly_apply_v0_seal_0971F.json",
+    "scripts/validate_template_preference_store_sidecar_readonly_apply_v0_seal_0971F.py",
+    "reports/0971F_TEMPLATE_PREFERENCE_STORE_SIDECAR_READONLY_APPLY_V0_SEAL_20260607_085828/template_preference_store_sidecar_readonly_apply_v0_seal_0971F_result.json",
+    "reports/0971F_TEMPLATE_PREFERENCE_STORE_SIDECAR_READONLY_APPLY_V0_SEAL_20260607_085828/template_preference_store_sidecar_readonly_apply_v0_seal_0971F_checklist.json",
+    "reports/0971F_TEMPLATE_PREFERENCE_STORE_SIDECAR_READONLY_APPLY_V0_SEAL_20260607_085828/template_preference_store_sidecar_readonly_apply_v0_seal_0971F_report.md",
+    "reports/0971F_TEMPLATE_PREFERENCE_STORE_SIDECAR_READONLY_APPLY_V0_SEAL_20260607_085828/template_preference_store_sidecar_readonly_apply_v0_seal_0971F_manifest.json"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "zip_paths_use_forward_slash": true
+}

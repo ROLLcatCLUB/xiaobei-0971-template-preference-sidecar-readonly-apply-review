@@ -1,0 +1,18 @@
+{
+  "stage_id": "0971B_TEMPLATE_PREFERENCE_STORE_SIDECAR_PAYLOAD_SCHEMA_CONTRACT",
+  "final_status": "CONTRACT_PASS",
+  "zip_file": "template_preference_store_sidecar_payload_schema_contract_0971B_review_package.zip",
+  "zip_entries": [
+    "docs/foundation/template_preference_store_sidecar_payload_schema_contract_0971B.md",
+    "docs/foundation/template_preference_store_sidecar_payload_schema_contract_0971B.json",
+    "docs/foundation/template_preference_store_sidecar_payload_schema_0971B.json",
+    "scripts/validate_template_preference_store_sidecar_payload_schema_contract_0971B.py",
+    "reports/0971B_TEMPLATE_PREFERENCE_STORE_SIDECAR_PAYLOAD_SCHEMA_CONTRACT_20260607_085828/template_preference_store_sidecar_payload_schema_contract_0971B_result.json",
+    "reports/0971B_TEMPLATE_PREFERENCE_STORE_SIDECAR_PAYLOAD_SCHEMA_CONTRACT_20260607_085828/template_preference_store_sidecar_payload_schema_contract_0971B_checklist.json",
+    "reports/0971B_TEMPLATE_PREFERENCE_STORE_SIDECAR_PAYLOAD_SCHEMA_CONTRACT_20260607_085828/template_preference_store_sidecar_payload_schema_contract_0971B_report.md",
+    "reports/0971B_TEMPLATE_PREFERENCE_STORE_SIDECAR_PAYLOAD_SCHEMA_CONTRACT_20260607_085828/template_preference_store_sidecar_payload_schema_contract_0971B_manifest.json"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "zip_paths_use_forward_slash": true
+}
